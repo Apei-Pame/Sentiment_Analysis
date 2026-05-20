@@ -1,0 +1,10 @@
+# Ignore report files
+*.pdf
+*.docx
+
+# Ignore virtual environment
+venv/
+
+# Ignore Python cache
+__pycache__/
+*.log
